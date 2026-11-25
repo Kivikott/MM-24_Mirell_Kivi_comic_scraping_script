@@ -1,0 +1,5 @@
+# Secret - never upload
+api_key.txt
+
+# Mac junk files
+.DS_Store
